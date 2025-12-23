@@ -1,0 +1,12 @@
+# Compiled object files
+build/*.o
+build/*.d
+
+# Executables
+redis
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
